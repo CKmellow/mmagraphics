@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Survival Shooter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+  
+  <div id="ui">
+    <h2>Score: <span id="scoreEl">0</span></h2>
+    <p>Arrow Keys to Move | Mouse to Aim | Click to Shoot</p>
+  </div>
+
+  <div id="gameOverOverlay" class="hidden">
+    <div id="gameOverPanel">
+      <h1>Game Over</h1>
+      <p>Final Score: <span id="finalScoreEl">0</span></p>
+      <button id="restartBtn" type="button">Restart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

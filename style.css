@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Dark background to make the neon colors pop */
+  background: #050508;
+  overflow: hidden; 
+  font-family: 'Courier New', Courier, monospace;
+}
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+#ui {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: white;
+  pointer-events: none; /* Lets clicks pass through to the canvas */
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+#ui h2 {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+#ui p {
+  font-size: 14px;
+  color: #aaaaaa;
+}
+
+#gameOverOverlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(3, 3, 6, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+#gameOverOverlay.hidden {
+  display: none;
+}
+
+#gameOverPanel {
+  min-width: 280px;
+  text-align: center;
+  padding: 24px 28px;
+  border: 2px solid #00f3ff;
+  border-radius: 12px;
+  background: rgba(7, 10, 16, 0.92);
+  color: #f6fbff;
+  box-shadow: 0 0 24px rgba(0, 243, 255, 0.45);
+}
+
+#gameOverPanel h1 {
+  margin-bottom: 10px;
+  font-size: 36px;
+  color: #ff5ec8;
+  text-shadow: 0 0 14px rgba(255, 94, 200, 0.65);
+}
+
+#gameOverPanel p {
+  margin-bottom: 18px;
+  font-size: 20px;
+}
+
+#restartBtn {
+  border: 1px solid #00f3ff;
+  background: rgba(0, 243, 255, 0.12);
+  color: #00f3ff;
+  font-family: inherit;
+  font-size: 16px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+  box-shadow: 0 0 12px rgba(0, 243, 255, 0.3);
+}
+
+#restartBtn:hover {
+  background: rgba(0, 243, 255, 0.2);
+  box-shadow: 0 0 16px rgba(0, 243, 255, 0.5);
+  transform: translateY(-1px);
+}
+
+#restartBtn:active {
+  transform: translateY(0);
+}
